@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.1.3](https://github.com/runapi-ai/qwen-3/releases/tag/v0.1.3) - 2026-12-09
+
+### Fixed
+- Fix wording in the Qwen 3 skill description for generating and editing images.
+
+
 ## [v0.1.2](https://github.com/runapi-ai/qwen-3/releases/tag/v0.1.2) - 2026-08-12
 
 ### Changed
